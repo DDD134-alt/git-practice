@@ -22,6 +22,8 @@ Git 브랜치 및 Pull Request 협업 실습
    AA : 작업 종류 (브랜치 유형) \n
    00 : 연결된 GitHub Issue 번호 \n
    BB : 작업 내용을 간단하게 표현한 이름 (케밥 케이스)
-4. git diff : 실제 변경 내용 확인
+4. git diff : 실제 변경 내용 확인 (q로 확인 종료)
 5. git add : Commit 대상으로 등록
-6. git diff --cached : 등록된 변경 내용 확인
+6. git diff --cached : 등록된 변경 내용 확인 (q로 확인 종료)
+7. git commit -m "type: 작업 내용 #이슈번호"
+8. git push -u origin 브랜치 이름
